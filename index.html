@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muthyala Avinash — Specialist Data Engineer &amp; Team Lead</title>
+  <meta
+    name="description"
+    content="Portfolio of Muthyala Avinash, Specialist Data Engineer and Team Lead architecting Azure Databricks lakehouses, multi-vendor entity resolution engines, high-scale search indexing layers, and GenAI vector pipelines."
+  />
+  <meta property="og:title" content="Muthyala Avinash — Specialist Data Engineer &amp; Team Lead" />
+  <meta
+    property="og:description"
+    content="Leading data engineering for an AI-led M&amp;A strategic intelligence platform — unifying 8 global vendors with transitive entity resolution, large-scale search indexing, and incremental GenAI vector pipelines."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0d0f" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0d0f'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-style='italic' fill='%23ece8e0'%3EMA%3C/text%3E%3Ccircle cx='51' cy='46' r='4.5' fill='%23f55b26'/%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <a href="#main-content" class="sr-only">Skip to main content</a>
+
+  <!-- Ultra-slim Fixed Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand" aria-label="Muthyala Avinash Home">
+          MA<span class="brand-dot">.</span>
+        </a>
+        <span class="live-clock" id="hyd-clock" aria-label="Current time in Hyderabad">HYD · IST --:--:--</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#profile" class="nav-link">Profile</a>
+        <a href="#lab" class="nav-link">Engine Lab</a>
+        <a href="#systems" class="nav-link">Systems</a>
+        <a href="#career" class="nav-link">Career</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-tools">
+        <button type="button" class="cmd-trigger" id="cmd-open-btn" aria-label="Open command palette">
+          <span>Command</span>
+          <span class="cmd-kbd">⌘K</span>
+        </button>
+
+        <button
+          type="button"
+          class="tool-btn"
+          id="theme-toggle"
+          aria-label="Switch to light drafting paper theme"
+          title="Switch theme"
+        >
+          <svg id="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="tool-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open menu"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#profile">01 · Profile</a>
+    <a href="#lab">02 · Resolution Lab</a>
+    <a href="#systems">03 · Systems</a>
+    <a href="#career">04 · Career</a>
+    <a href="#stack">05 · Stack</a>
+    <a href="#contact">06 · Contact</a>
+    <button type="button" class="drawer-cmd" id="mobile-cmd-btn">Command Palette <span>⌘K</span></button>
+    <a href="mailto:avinashmuthyala15@gmail.com?subject=Resume%20Request">Request Resume via Email</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero with Live Convergence Canvas -->
+    <section id="top" class="hero">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-content">
+        <div class="hero-meta-bar">
+          <div class="hero-meta-left">
+            <span>Specialist Data Engineer &amp; Team Lead</span>
+            <span class="meta-sep">/</span>
+            <span>LTM · Global Consulting Client</span>
+          </div>
+          <div class="hero-meta-right">
+            <span>Hyderabad, India</span>
+            <span class="meta-sep">/</span>
+            <span>Vol. 2026</span>
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line-first">MUTHYALA</span>
+          <span class="line-second">Avinash<span class="title-mark">.</span></span>
+        </h1>
+
+        <div class="hero-bottom-grid">
+          <p class="hero-statement">
+            Architecting <strong>multi-vendor lakehouses</strong>, deterministic <strong>entity resolution engines</strong>, and delta-loaded <strong>GenAI data pipelines</strong> — turning fragmented enterprise feeds into one trusted source of strategic truth.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#lab" class="btn btn-signal magnetic" id="hero-lab-btn">
+              Launch Engine Lab
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="mailto:avinashmuthyala15@gmail.com?subject=Resume%20Request"
+              class="btn btn-outline magnetic"
+              id="hero-resume-btn"
+            >
+              Request Resume
+            </a>
+            <a
+              href="https://www.linkedin.com/in/avinash-muthyala-040528270/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-link"
+              id="hero-linkedin-btn"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-telemetry" aria-label="Production scale telemetry">
+          <div class="telemetry-item">
+            <div class="telemetry-num"><span data-count="8">8</span>+ yrs</div>
+            <div class="telemetry-label">Total Experience · 4+ yrs ETL/ELT</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-num" data-count="8">8</div>
+            <div class="telemetry-label">Global Vendors Unified</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-num"><span data-count="100">100</span>+</div>
+            <div class="telemetry-label">Curated Lakehouse Tables</div>
+          </div>
+          <div class="telemetry-item">
+            <div class="telemetry-num">100s GB</div>
+            <div class="telemetry-label">Weekly Search Indexing Scale</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Capabilities Ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Entity Resolution</span>
+        <span class="marquee-item">Azure Databricks</span>
+        <span class="marquee-item">Unity Catalog</span>
+        <span class="marquee-item">Delta Lake</span>
+        <span class="marquee-item">Transitive Matching</span>
+        <span class="marquee-item">Elasticsearch</span>
+        <span class="marquee-item">OpenAI Embeddings</span>
+        <span class="marquee-item">Cosmos DB Vector Store</span>
+        <span class="marquee-item">PySpark &amp; Scala</span>
+        <span class="marquee-item">Medallion Architecture</span>
+        <span class="marquee-item">Entity Resolution</span>
+        <span class="marquee-item">Azure Databricks</span>
+        <span class="marquee-item">Unity Catalog</span>
+        <span class="marquee-item">Delta Lake</span>
+        <span class="marquee-item">Transitive Matching</span>
+        <span class="marquee-item">Elasticsearch</span>
+        <span class="marquee-item">OpenAI Embeddings</span>
+        <span class="marquee-item">Cosmos DB Vector Store</span>
+        <span class="marquee-item">PySpark &amp; Scala</span>
+        <span class="marquee-item">Medallion Architecture</span>
+      </div>
+    </div>
+
+    <!-- 01 / Profile Manifesto -->
+    <section id="profile" class="section">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-kicker">01 / Profile</span>
+        </div>
+        <div class="manifesto-grid reveal">
+          <div>
+            <p class="manifesto-lead">
+              Most data problems aren’t volume problems — they’re <em>trust</em> problems. I lead teams that turn multiple conflicting enterprise feeds into one auditable, AI-ready truth.
+            </p>
+            <div class="manifesto-body">
+              <p>
+                Today I lead the data engineering team for an <strong>AI-led M&amp;A strategic intelligence platform</strong> built for a global strategy consulting client — powering 360-degree insights on growth, risk, competitor landscapes, and deal lifecycle strategy across multi-year transaction history.
+              </p>
+              <p>
+                My path started inside IKEA India’s customer operations, where data-driven reporting earned an internal leap into Big Data Engineering during COVID-19 — grounding every Databricks job, governance policy, and vector pipeline I design in how real decision-makers use it.
+              </p>
+            </div>
+          </div>
+
+          <aside class="dossier" aria-label="Executive dossier">
+            <h2 class="dossier-title">Executive Dossier</h2>
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Role</dt>
+                <dd>Senior Data Engineer | Team Lead</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Company</dt>
+                <dd>LTM (formerly LTIMindtree)</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Client Sector</dt>
+                <dd>Global Strategy Consulting (Big 4)</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Domain</dt>
+                <dd>M&amp;A Intelligence &amp; GenAI Data</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Base</dt>
+                <dd>Hyderabad, India</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Degree</dt>
+                <dd>B.Tech, EEE (2017)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Interactive Entity Resolution Engine Lab -->
+    <section id="lab" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">02 / Interactive Engine Lab</span>
+            <h2 class="display-h2">Don’t just read it. <em>Run it.</em></h2>
+          </div>
+          <p class="section-desc">
+            A live browser simulation illustrating deterministic priority-based scoring and transitive matching logic (A=B, B=C → A=B=C) using anonymized synthetic feeds. Toggle sources on or off and execute a resolution pass.
+          </p>
+        </div>
+
+        <div class="er-lab reveal" id="er-lab">
+          <!-- Single straight-line toolbar -->
+          <div class="er-toolbar">
+            <div class="er-scenarios" role="tablist" aria-label="Entity resolution scenarios">
+              <button type="button" class="er-scenario-btn active" role="tab" aria-selected="true" data-scenario="direct">
+                01 · Direct Match
+              </button>
+              <button type="button" class="er-scenario-btn" role="tab" aria-selected="false" data-scenario="transitive">
+                02 · Transitive (A=B=C)
+              </button>
+              <button type="button" class="er-scenario-btn" role="tab" aria-selected="false" data-scenario="conflict">
+                03 · Attribute Conflict
+              </button>
+            </div>
+            <div class="er-run-group">
+              <div class="er-view-toggle" role="group" aria-label="Deduplication view mode">
+                <button type="button" class="er-mode-btn" id="er-mode-raw" data-mode="raw" aria-pressed="false">Before</button>
+                <button type="button" class="er-mode-btn active" id="er-mode-dedup" data-mode="dedup" aria-pressed="true">After Dedup</button>
+              </div>
+              <button type="button" class="btn btn-signal er-run-btn" id="er-run-btn">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span id="er-run-label">Run Resolution Pass</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Straight-line 5-column pipeline metrics bar -->
+          <div class="er-funnel" id="er-funnel" aria-label="Deduplication pipeline counts">
+            <div class="er-funnel-cell">
+              <span class="er-funnel-num" id="fn-incoming">5</span>
+              <span class="er-funnel-label">Incoming</span>
+            </div>
+            <div class="er-funnel-cell">
+              <span class="er-funnel-num" id="fn-matched">4</span>
+              <span class="er-funnel-label">Matched</span>
+            </div>
+            <div class="er-funnel-cell er-funnel-removed">
+              <span class="er-funnel-num" id="fn-removed">3</span>
+              <span class="er-funnel-label">Removed</span>
+            </div>
+            <div class="er-funnel-cell er-funnel-ok">
+              <span class="er-funnel-num" id="fn-golden">1</span>
+              <span class="er-funnel-label">Golden</span>
+            </div>
+            <div class="er-funnel-cell er-funnel-sep">
+              <span class="er-funnel-num" id="fn-separate">1</span>
+              <span class="er-funnel-label">Separate</span>
+            </div>
+          </div>
+
+          <!-- Straight-line 3-column stage with dynamic pixel-accurate SVG bridge -->
+          <div class="er-stage" id="er-stage">
+            <div class="er-col">
+              <div class="er-col-label">
+                <span>Incoming Vendor Feeds</span>
+                <span id="er-active-count">5 / 5 active</span>
+              </div>
+              <div class="er-records" id="er-records"></div>
+            </div>
+
+            <div class="er-bridge" aria-hidden="true">
+              <svg id="er-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+            </div>
+
+            <div class="er-col er-outputs">
+              <div class="er-col-label">
+                <span id="er-output-heading">Reconciled Output</span>
+                <span id="er-output-status">After Deduplication</span>
+              </div>
+
+              <!-- After Dedup View: Golden Record + Separate Entity -->
+              <div class="er-dedup-view" id="er-dedup-view">
+                <div class="er-golden" id="er-golden">
+                  <div class="er-golden-top">
+                    <div>
+                      <span class="er-golden-id" id="er-golden-id">ENTITY_ID · #GR-0041</span>
+                      <span class="er-survivor-meta" id="er-survivor-meta">Survivor: Vendor A (P1)</span>
+                    </div>
+                    <div class="er-score-wrap">
+                      <span class="er-golden-score" id="er-golden-score">Match 94%</span>
+                      <span class="er-score-sub" id="er-score-sub">Direct key match</span>
+                    </div>
+                  </div>
+                  <div class="er-golden-grid" id="er-golden-fields"></div>
+                  <div class="er-score-breakdown" id="er-score-breakdown"></div>
+                </div>
+
+                <div class="er-separate-card" id="er-separate-card">
+                  <div class="er-separate-top">
+                    <span class="er-separate-tag" id="er-separate-tag">NO MATCH · KEPT SEPARATE</span>
+                    <span class="er-separate-id" id="er-separate-id">#ENT-0912</span>
+                  </div>
+                  <div id="er-separate-body"></div>
+                </div>
+              </div>
+
+              <!-- Before Dedup View: Unmerged Staging Table -->
+              <div class="er-raw-view" id="er-raw-view" hidden>
+                <div class="er-raw-head">
+                  <span class="er-raw-tag">UNMERGED STAGING · PRE-DEDUP</span>
+                  <span class="er-raw-count" id="er-raw-count">5 separate rows</span>
+                </div>
+                <div class="er-raw-table" id="er-raw-table"></div>
+                <div class="er-raw-foot">
+                  Duplicates are not merged, missing attributes are still blank, and unrelated lookalikes sit in the same table. Click <strong>After Dedup</strong> or <strong>Run Resolution Pass</strong> to execute priority matching.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Straight-line bottom audit trace & disclaimer bar -->
+          <div class="er-foot-bar">
+            <div class="er-trace" id="er-trace"></div>
+            <div class="er-foot-meta">
+              <span class="er-phase-pill" id="er-phase-pill">Ready</span>
+              <span class="er-disclaimer">Conceptual Demo · Synthetic Data</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Production Systems Blueprint -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">03 / Architecture Case Studies</span>
+            <h2 class="display-h2">Blueprint <em>architectures.</em></h2>
+          </div>
+          <p class="section-desc">
+            Select a generalized architecture pattern below, then click any stage node inside its schematic to inspect the engineering design choices behind it.
+          </p>
+        </div>
+
+        <div class="systems-shell reveal">
+          <div class="systems-nav" role="tablist" aria-label="Production systems">
+            <button type="button" class="sys-nav-btn active" role="tab" aria-selected="true" data-sys="sys-lakehouse">
+              <span class="sys-nav-idx">SYSTEM 01</span>
+              <span class="sys-nav-title">M&amp;A Lakehouse &amp; Entity Resolution</span>
+              <span class="sys-nav-sub">8 Vendors · 100+ Tables</span>
+            </button>
+            <button type="button" class="sys-nav-btn" role="tab" aria-selected="false" data-sys="sys-genai">
+              <span class="sys-nav-idx">SYSTEM 02</span>
+              <span class="sys-nav-title">Enterprise GenAI Vector Pipeline</span>
+              <span class="sys-nav-sub">Embeddings · Delta Load</span>
+            </button>
+            <button type="button" class="sys-nav-btn" role="tab" aria-selected="false" data-sys="sys-search">
+              <span class="sys-nav-idx">SYSTEM 03</span>
+              <span class="sys-nav-title">Distributed Search Indexing Layer</span>
+              <span class="sys-nav-sub">100s GB / wk · Multi-Domain</span>
+            </button>
+            <button type="button" class="sys-nav-btn" role="tab" aria-selected="false" data-sys="sys-ikea">
+              <span class="sys-nav-idx">SYSTEM 04</span>
+              <span class="sys-nav-title">Retail Medallion &amp; Loyalty Pipeline</span>
+              <span class="sys-nav-sub">IKEA India · OAuth API</span>
+            </button>
+          </div>
+
+          <div class="systems-viewport" id="systems-viewport">
+            <article class="sys-view active" id="sys-lakehouse">
+              <div class="sys-view-meta">
+                <span>AI-Led M&amp;A Intelligence · LTM</span>
+                <span>2022 – Present</span>
+              </div>
+              <h3 class="sys-view-title">Multi-Vendor M&amp;A Lakehouse &amp; Entity Resolution</h3>
+              <p class="sys-view-lead">
+                Modular Azure Databricks ETL pipelines integrating eight global financial and market intelligence vendors into one reconciled golden dataset covering multi-year investor–investee relationships and deal activity.
+              </p>
+              <div class="schematic" data-detail-target="detail-lakehouse">
+                <button type="button" class="stage-node active" data-detail="<strong>Stage 01 · Ingestion:</strong> Azure Data Factory (ADF) orchestrates extraction from third-party APIs, structured feeds, and file-based drops across 8 global commercial vendors into cloud object storage prior to distributed processing.">
+                  <div class="stage-node-step"><span>STAGE 01</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Multi-Vendor Ingestion</div>
+                  <div class="stage-node-short">ADF orchestrating APIs, structured feeds &amp; file drops to object storage.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 02 · Resolution Engine:</strong> Separate modular Databricks tasks run company matching, transaction matching, deduplication, and transitive linkage (A=B, B=C → A=B=C) using priority-based scoring so missing attributes are enriched from secondary feeds without overwriting authoritative fields.">
+                  <div class="stage-node-step"><span>STAGE 02</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Scoring &amp; Transitive Graph</div>
+                  <div class="stage-node-short">Priority scoring, dedup &amp; A=B=C linkage across 100+ curated tables.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 03 · Governed Serving:</strong> Databricks Unity Catalog enforces fine-grained access control, data lineage tracking, and audit compliance across tables and notebooks. CI/CD pipelines automate promotion across dev, staging, and production.">
+                  <div class="stage-node-step"><span>STAGE 03</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Unity Catalog Gold Layer</div>
+                  <div class="stage-node-short">Lineage, governance &amp; CI/CD feeding search and GenAI apps.</div>
+                </button>
+              </div>
+              <div class="stage-detail-bar" id="detail-lakehouse">
+                <strong>Stage 01 · Ingestion:</strong> Azure Data Factory (ADF) orchestrates extraction from third-party APIs, structured feeds, and file-based drops across 8 global commercial vendors into cloud object storage prior to distributed processing.
+              </div>
+              <div class="sys-chips">
+                <span class="sys-chip">Azure Databricks</span>
+                <span class="sys-chip">PySpark</span>
+                <span class="sys-chip">Spark SQL</span>
+                <span class="sys-chip">Unity Catalog</span>
+                <span class="sys-chip">Delta Lake</span>
+                <span class="sys-chip">Azure Data Factory</span>
+                <span class="sys-chip">Azure DevOps CI/CD</span>
+              </div>
+            </article>
+
+            <article class="sys-view" id="sys-genai">
+              <div class="sys-view-meta">
+                <span>Enterprise GenAI Data Layer</span>
+                <span>RAG-Ready Serving</span>
+              </div>
+              <h3 class="sys-view-title">Enterprise GenAI Vectorization &amp; Delta Pipeline</h3>
+              <p class="sys-view-lead">
+                Production pipeline preparing structured M&amp;A intelligence for enterprise RAG retrieval — pairing dense embeddings with incremental delta detection to eliminate unnecessary recomputation.
+              </p>
+              <div class="schematic" data-detail-target="detail-genai">
+                <button type="button" class="stage-node active" data-detail="<strong>Stage 01 · Serving Tables:</strong> Consolidated serving views model core business entities, transactions, and financials directly from the entity-resolved golden layer for clean, grounded prompt context.">
+                  <div class="stage-node-step"><span>STAGE 01</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Consolidated Serving Views</div>
+                  <div class="stage-node-short">Entities, transactions &amp; financials modeled for reliable RAG grounding.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 02 · Delta Vectorization:</strong> Compares each batch against previous loads to isolate net-new records only — invoking embedding generation exclusively for deltas to cut compute costs and pipeline execution time.">
+                  <div class="stage-node-step"><span>STAGE 02</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Delta Diff &amp; Embeddings</div>
+                  <div class="stage-node-short">Embeds net-new records incrementally without full re-indexing.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 03 · Dual-Store Persistence:</strong> Writes dense vector representations to a managed vector store while persisting authoritative original records in a relational database for exact lookup and auditability.">
+                  <div class="stage-node-step"><span>STAGE 03</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Vector + Relational Store</div>
+                  <div class="stage-node-short">Semantic vector retrieval paired with authoritative source records.</div>
+                </button>
+              </div>
+              <div class="stage-detail-bar" id="detail-genai">
+                <strong>Stage 01 · Serving Tables:</strong> Consolidated serving views model core business entities, transactions, and financials directly from the entity-resolved golden layer for clean, grounded prompt context.
+              </div>
+              <div class="sys-chips">
+                <span class="sys-chip">OpenAI Embeddings</span>
+                <span class="sys-chip">Vector Data Pipelines</span>
+                <span class="sys-chip">Azure Cosmos DB</span>
+                <span class="sys-chip">SQL Server</span>
+                <span class="sys-chip">Delta Load Processing</span>
+                <span class="sys-chip">PySpark</span>
+              </div>
+            </article>
+
+            <article class="sys-view" id="sys-search">
+              <div class="sys-view-meta">
+                <span>Search &amp; Discovery Layer</span>
+                <span>Hundreds of GB Weekly</span>
+              </div>
+              <h3 class="sys-view-title">High-Volume Elasticsearch Indexing Jobs</h3>
+              <p class="sys-view-lead">
+                Distributed indexing pipelines translating reconciled Lakehouse datasets into low-latency search indexes powering interactive widgets, filters, and strategic dashboards.
+              </p>
+              <div class="schematic" data-detail-target="detail-search">
+                <button type="button" class="stage-node active" data-detail="<strong>Stage 01 · Gold Extraction:</strong> Reads validated, Unity Catalog-governed Lakehouse datasets prepared for denormalized document indexing.">
+                  <div class="stage-node-step"><span>STAGE 01</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Gold Input Shaping</div>
+                  <div class="stage-node-short">Transforms relational entities into search-optimized JSON documents.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 02 · Bulk Indexing:</strong> Executes isolated, modular Databricks indexing jobs publishing hundreds of GB weekly across domain-specific search indexes spanning entities, financials, deals, and reference taxonomies.">
+                  <div class="stage-node-step"><span>STAGE 02</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Multi-Domain Indexes</div>
+                  <div class="stage-node-short">Entities, financials, transactions, search &amp; reference taxonomies.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 03 · Widget Serving:</strong> Backs platform dashboards, competitor comparisons, and low-latency filtering with predictable weekly refreshes and clean task-level debugging.">
+                  <div class="stage-node-step"><span>STAGE 03</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Platform Dashboards</div>
+                  <div class="stage-node-short">Powers live widgets, multi-facet filtering &amp; strategic search.</div>
+                </button>
+              </div>
+              <div class="stage-detail-bar" id="detail-search">
+                <strong>Stage 01 · Gold Extraction:</strong> Reads validated, Unity Catalog-governed Lakehouse datasets prepared for denormalized document indexing.
+              </div>
+              <div class="sys-chips">
+                <span class="sys-chip">Elasticsearch</span>
+                <span class="sys-chip">Azure Databricks</span>
+                <span class="sys-chip">PySpark</span>
+                <span class="sys-chip">Spark SQL</span>
+                <span class="sys-chip">JSON</span>
+              </div>
+            </article>
+
+            <article class="sys-view" id="sys-ikea">
+              <div class="sys-view-meta">
+                <span>IKEA India · Retail &amp; Loyalty</span>
+                <span>2020 – 2022</span>
+              </div>
+              <h3 class="sys-view-title">Retail Medallion Lakehouse &amp; Loyalty Ingestion</h3>
+              <p class="sys-view-lead">
+                Designed end-to-end big data pipelines supporting IKEA India’s sales reporting and IKEA Family customer loyalty engagement across thousands of retail SKUs on Spark, Hive, Delta Lake, and Hadoop.
+              </p>
+              <div class="schematic" data-detail-target="detail-ikea">
+                <button type="button" class="stage-node active" data-detail="<strong>Stage 01 · Bronze Ingestion:</strong> Automated RDBMS-to-HDFS extraction via UNIX shell scripts and Sqoop alongside authenticated SaaS API pulls for customer loyalty events (Avro, Parquet, JSON).">
+                  <div class="stage-node-step"><span>STAGE 01</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Bronze · Sqoop &amp; APIs</div>
+                  <div class="stage-node-short">Raw HDFS ingestion &amp; SaaS API loyalty feeds across thousands of SKUs.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 02 · Silver Validation:</strong> PySpark, Scala, and Hive jobs on Databricks and Cloudera Hadoop (CDH) applied schema validation, cleansing, and standardization rules over Delta Lake tables.">
+                  <div class="stage-node-step"><span>STAGE 02</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Silver · Spark &amp; Hive</div>
+                  <div class="stage-node-short">Cleansing, validation &amp; semi-structured normalization.</div>
+                </button>
+                <button type="button" class="stage-node" data-detail="<strong>Stage 03 · Gold BI Tables:</strong> Delivered aggregated product-level tables tracking purchase behavior, loyalty engagement, and discount eligibility for retail business intelligence.">
+                  <div class="stage-node-step"><span>STAGE 03</span><span>CLICK</span></div>
+                  <div class="stage-node-title">Gold · Retail BI</div>
+                  <div class="stage-node-short">Sales tracking &amp; loyalty eligibility analytics at product scale.</div>
+                </button>
+              </div>
+              <div class="stage-detail-bar" id="detail-ikea">
+                <strong>Stage 01 · Bronze Ingestion:</strong> Automated RDBMS-to-HDFS extraction via UNIX shell scripts and Sqoop alongside authenticated SaaS API pulls for customer loyalty events (Avro, Parquet, JSON).
+              </div>
+              <div class="sys-chips">
+                <span class="sys-chip">Apache Spark</span>
+                <span class="sys-chip">Scala</span>
+                <span class="sys-chip">Apache Hive</span>
+                <span class="sys-chip">Delta Lake</span>
+                <span class="sys-chip">Sqoop</span>
+                <span class="sys-chip">Cloudera Hadoop (CDH)</span>
+                <span class="sys-chip">UNIX Shell</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Career Chapters -->
+    <section id="career" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">04 / Career Chapters</span>
+            <h2 class="display-h2">Eight years of <em>compounding</em> scope.</h2>
+          </div>
+          <p class="section-desc">
+            From customer-facing excellence and operational analytics to owning the data architecture behind an enterprise AI-led M&amp;A platform.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <article class="chapter">
+            <div class="chapter-num" aria-hidden="true">01</div>
+            <div>
+              <div class="chapter-dates">Jun 2022 – Present</div>
+              <div class="chapter-org">LTM (formerly LTIMindtree)</div>
+              <div class="chapter-client">Global Strategy Consulting Client (Big 4)</div>
+            </div>
+            <div>
+              <h3 class="chapter-role">Senior Data Engineer | Team Lead</h3>
+              <p class="chapter-summary">
+                Leading the data engineering team for an <strong>AI-led M&amp;A strategic intelligence platform</strong> — coordinating sprint deliverables with backend, product, and ingestion teams across regular production releases.
+              </p>
+              <ul class="chapter-list">
+                <li>Architect end-to-end Azure Databricks ETL pipelines integrating 8 global financial and market intelligence vendors across 100+ curated lakehouse tables.</li>
+                <li>Designed a deterministic entity resolution engine with priority-based scoring and transitive matching (A=B, B=C → A=B=C), establishing single golden records across multi-year M&amp;A transactions and co-investor networks.</li>
+                <li>Built and tuned distributed Elasticsearch indexing jobs delivering hundreds of GB weekly across domain-specific search indexes powering platform widgets and dashboards.</li>
+                <li>Delivered incremental delta-loaded vectorization pipelines supporting enterprise GenAI (RAG) retrieval with dual vector and relational persistence.</li>
+              </ul>
+              <ul class="chapter-extra" id="extra-ch1">
+                <li>Orchestrated matching, transaction resolution, deduplication, transitive linkage, and indexing as isolated modular Databricks tasks inside a unified pipeline.</li>
+                <li>Enforced access control, data lineage, and audit compliance using Databricks Unity Catalog.</li>
+                <li>Built and maintained Azure DevOps CI/CD pipelines across dev, staging, and production, and coordinated ADF ingestion into cloud object storage.</li>
+              </ul>
+              <button
+                type="button"
+                class="chapter-toggle"
+                aria-expanded="false"
+                aria-controls="extra-ch1"
+                data-expand="extra-ch1"
+                data-more="+ Expand full technical log (3)"
+                data-less="− Collapse technical log"
+              >
+                + Expand full technical log (3)
+              </button>
+            </div>
+          </article>
+
+          <article class="chapter">
+            <div class="chapter-num" aria-hidden="true">02</div>
+            <div>
+              <div class="chapter-dates">May 2020 – May 2022</div>
+              <div class="chapter-org">IKEA India</div>
+              <div class="chapter-client">Retail Operations &amp; Loyalty Data</div>
+            </div>
+            <div>
+              <h3 class="chapter-role">Big Data Developer</h3>
+              <p class="chapter-summary">
+                Selected into the data engineering team via an internal posting during COVID-19 after demonstrating standout analytical and reporting skills.
+              </p>
+              <ul class="chapter-list">
+                <li>Implemented Bronze/Silver/Gold medallion pipelines using Apache Spark (PySpark, Scala), Hive, and Delta Lake for product-level retail BI.</li>
+                <li>Built authenticated SaaS API ingestion workflows for IKEA Family loyalty tracking across thousands of retail SKUs.</li>
+                <li>Automated RDBMS-to-HDFS extraction, Hive staging, and table loads with UNIX shell scripts and Sqoop across Avro, Parquet, and JSON on Cloudera Hadoop (CDH).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="chapter">
+            <div class="chapter-num" aria-hidden="true">03</div>
+            <div>
+              <div class="chapter-dates">May 2018 – Apr 2020</div>
+              <div class="chapter-org">IKEA India</div>
+              <div class="chapter-client">Customer Operations</div>
+            </div>
+            <div>
+              <h3 class="chapter-role">Customer Relations Co-worker</h3>
+              <ul class="chapter-list">
+                <li>Handled 20+ daily customer interactions covering queries, plan sales, and resolutions with a 90%+ CSAT rate.</li>
+                <li>Trained 10 employees on internal customer-service platforms and end-to-end case handling.</li>
+                <li>Surfaced operational improvements via Excel reporting, earning internal recommendation into Data Engineering.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Technical Specification Index -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">05 / Specification Index</span>
+            <h2 class="display-h2">Technical <em>inventory.</em></h2>
+          </div>
+          <p class="section-desc">
+            Every layer of the engineering toolkit — filtered by discipline and paired with its role in production platforms.
+          </p>
+        </div>
+
+        <div class="spec-filters reveal" role="group" aria-label="Filter specification rows">
+          <button type="button" class="spec-filter active" data-filter="all">All Layers</button>
+          <button type="button" class="spec-filter" data-filter="core">Languages &amp; Processing</button>
+          <button type="button" class="spec-filter" data-filter="cloud">Cloud &amp; Databases</button>
+          <button type="button" class="spec-filter" data-filter="ai">Architecture &amp; GenAI</button>
+          <button type="button" class="spec-filter" data-filter="ops">Formats &amp; DevOps</button>
+        </div>
+
+        <div class="spec-table reveal" id="spec-table">
+          <div class="spec-row" data-cat="core">
+            <div class="spec-layer">Languages</div>
+            <div class="spec-tech">Python, PySpark, Scala, Spark SQL, SQL, UNIX Shell Scripting</div>
+            <div class="spec-role">Distributed transformations, scoring algorithms &amp; workflow automation</div>
+          </div>
+          <div class="spec-row" data-cat="core">
+            <div class="spec-layer">Big Data &amp; Lakehouse</div>
+            <div class="spec-tech">Apache Spark, Azure Databricks (Notebooks, Unity Catalog), Delta Lake, Apache Iceberg, Hadoop (HDFS, MapReduce), Hive, Sqoop, HBase</div>
+            <div class="spec-role">Large-scale ETL/ELT, governance, lineage &amp; multi-layer medallion storage</div>
+          </div>
+          <div class="spec-row" data-cat="cloud">
+            <div class="spec-layer">Cloud &amp; Orchestration</div>
+            <div class="spec-tech">Azure (Databricks, Data Factory, Blob Storage, Cosmos DB, DevOps CI/CD), AWS (S3, EMR, EC2, RDS), Apache Airflow</div>
+            <div class="spec-role">Multi-vendor ingestion, modular task orchestration &amp; automated releases</div>
+          </div>
+          <div class="spec-row" data-cat="cloud">
+            <div class="spec-layer">Databases &amp; Search</div>
+            <div class="spec-tech">Elasticsearch, Azure Cosmos DB (MongoDB API), SQL Server, MySQL</div>
+            <div class="spec-role">High-scale search indexing, vector serving &amp; relational persistence</div>
+          </div>
+          <div class="spec-row" data-cat="ai">
+            <div class="spec-layer">Data Architecture</div>
+            <div class="spec-tech">Medallion Architecture (Bronze/Silver/Gold), Data Lakehouse, ETL/ELT, Entity Resolution, Master Data Management, Data Quality &amp; Governance</div>
+            <div class="spec-role">Golden record reconciliation, transitive linkage &amp; auditable lineage</div>
+          </div>
+          <div class="spec-row" data-cat="ai">
+            <div class="spec-layer">GenAI Data Layer</div>
+            <div class="spec-tech">OpenAI Embeddings, Vector Data Pipelines, Cosmos DB Vector Store</div>
+            <div class="spec-role">Delta-loaded vectorization powering enterprise RAG retrieval</div>
+          </div>
+          <div class="spec-row" data-cat="ops">
+            <div class="spec-layer">Data Formats</div>
+            <div class="spec-tech">Delta, Parquet, Avro, ORC, JSON, XML, CSV</div>
+            <div class="spec-role">Columnar lakehouse storage &amp; semi-structured vendor feed ingestion</div>
+          </div>
+          <div class="spec-row" data-cat="ops">
+            <div class="spec-layer">Tools &amp; Practices</div>
+            <div class="spec-tech">Git, GitHub, Azure DevOps (CI/CD Pipelines), Databricks Notebooks, Cloudera (CDH), Agile/Scrum</div>
+            <div class="spec-role">Versioned delivery, sprint leadership &amp; multi-environment promotion</div>
+          </div>
+        </div>
+
+        <div class="edu-band reveal">
+          <div>
+            <div class="edu-label">Education</div>
+            <div class="edu-main">B.Tech — Electrical &amp; Electronics Engineering</div>
+            <div class="edu-school">Godavari Institute of Engineering and Technology, Rajahmundry</div>
+          </div>
+          <span class="edu-year">2013 – 2017</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact Studio -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-kicker">06 / Contact</span>
+          <h2 class="contact-display">Let’s build something <em>resilient.</em></h2>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-list">
+            <div class="contact-item">
+              <div>
+                <span class="contact-k">Direct Email</span>
+                <a href="mailto:avinashmuthyala15@gmail.com" class="contact-v">avinashmuthyala15@gmail.com</a>
+              </div>
+              <button type="button" class="copy-chip" data-copy="avinashmuthyala15@gmail.com">Copy</button>
+            </div>
+            <div class="contact-item">
+              <div>
+                <span class="contact-k">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/avinash-muthyala-040528270/" target="_blank" rel="noopener noreferrer" class="contact-v">
+                  linkedin.com/in/avinash-muthyala-040528270
+                </a>
+              </div>
+              <a href="https://www.linkedin.com/in/avinash-muthyala-040528270/" target="_blank" rel="noopener noreferrer" class="copy-chip">Open ↗</a>
+            </div>
+            <div class="contact-item">
+              <div>
+                <span class="contact-k">Resume</span>
+                <span class="contact-v">Available upon request via email or LinkedIn</span>
+              </div>
+              <a href="mailto:avinashmuthyala15@gmail.com?subject=Resume%20Request" class="copy-chip">Request</a>
+            </div>
+          </div>
+
+          <form id="contact-form" class="studio-form" novalidate>
+            <h3 class="form-heading">Transmit a Note</h3>
+            <p class="form-sub">Opens your mail client pre-addressed to avinashmuthyala15@gmail.com</p>
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="field">
+              <label for="sender-subject">Subject</label>
+              <input id="sender-subject" name="subject" type="text" placeholder="Data Engineering Lead Opportunity" required />
+            </div>
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" placeholder="Tell me about the platform, team, or problem you're solving." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-signal" style="width: 100%;">
+              Launch Email Draft
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="current-year">2026</span> Muthyala Avinash · Hyderabad, India</span>
+      <div class="footer-links">
+        <a href="#top">Top ↑</a>
+        <a href="#lab">Engine Lab</a>
+        <a href="mailto:avinashmuthyala15@gmail.com?subject=Resume%20Request">Request Resume</a>
+        <a href="https://www.linkedin.com/in/avinash-muthyala-040528270/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/AvinashMuthyala/AvinashMuthyala.github.io" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal (⌘K) -->
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="color: var(--ink-muted);">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="cmd-input" placeholder="Jump to section, open system, copy email…" autocomplete="off" />
+        <span class="cmd-kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+      <div class="cmd-foot">
+        <span>↑↓ Navigate · ↵ Execute</span>
+        <span>Muthyala Avinash</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
